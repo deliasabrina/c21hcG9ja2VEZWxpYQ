@@ -12,7 +12,77 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Delia =====
-[1]Delia       |12:45:50 | 29-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Delia       |14:41:59 | 30-11-2026| login OK @deliasbrn | score=3730 rank=2069
+[1]Delia       |14:41:59 | 30-11-2026| serverTime=2026-11-30T14:41:59.000Z local=2026-11-30T14:41:59.908Z
+--> [1]Delia menjalankan: Claim Daily
+[1]Delia       |14:42:03 | 30-11-2026| daily: OK +10 poin score=3740
+--> [1]Delia menjalankan: Auto All Tasks (16 pending)
+[1]Delia       |14:42:05 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412569393731262
+[1]Delia       |14:42:05 | 30-11-2026| delay 10s...
+[1]Delia       |14:42:17 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412460581392177
+[1]Delia       |14:42:17 | 30-11-2026| delay 10s...
+[1]Delia       |14:42:31 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412398008972322
+[1]Delia       |14:42:31 | 30-11-2026| delay 10s...
+[1]Delia       |14:42:44 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412707460893681
+[1]Delia       |14:42:44 | 30-11-2026| delay 10s...
+[1]Delia       |14:42:57 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412688651615247
+[1]Delia       |14:42:57 | 30-11-2026| delay 10s...
+[1]Delia       |14:43:08 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412521215107111
+[1]Delia       |14:43:08 | 30-11-2026| delay 10s...
+[1]Delia       |14:43:20 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412738029050738
+[1]Delia       |14:43:20 | 30-11-2026| delay 10s...
+[1]Delia       |14:43:34 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412678750553015
+[1]Delia       |14:43:34 | 30-11-2026| delay 10s...
+[1]Delia       |14:43:50 | 30-11-2026| [9/16] a77eaf84 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deliasbrn/status/2127412836530488547
+[1]Delia       |14:43:50 | 30-11-2026| delay 10s...
+[1]Delia       |14:44:02 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412825893674896
+[1]Delia       |14:44:02 | 30-11-2026| delay 10s...
+[1]Delia       |14:44:15 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127412959577796593
+[1]Delia       |14:44:15 | 30-11-2026| delay 10s...
+[1]Delia       |14:44:28 | 30-11-2026| [12/16] fefd4300 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deliasbrn/status/2127412916784330172
+[1]Delia       |14:44:28 | 30-11-2026| delay 10s...
+[1]Delia       |14:44:39 | 30-11-2026| [13/16] cf66ed7b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deliasbrn/status/2127413234594140165
+[1]Delia       |14:44:39 | 30-11-2026| delay 10s...
+[1]Delia       |14:44:58 | 30-11-2026| [14/16] 9e2b4046 (reply) verify GAGAL http=503 resp={"error":"混み合っています。数秒おいて、もう一度お試しください。 / The site is busy. Please try again in a few seconds."} | proof=https://x.com/deliasbrn/status/2127413124604222180
+[1]Delia       |14:44:58 | 30-11-2026| delay 10s...
+[1]Delia       |14:45:12 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127413296922564417
+[1]Delia       |14:45:12 | 30-11-2026| delay 10s...
+[1]Delia       |14:45:26 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/deliasbrn/status/2127413352858326225
+[1]Delia       |14:45:26 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Delia       |14:45:28 | 30-11-2026| [1/1] 4a551cbc (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/deliasbrn/status/2127413350244807206
+--> [1]Delia menjalankan: Watch Anime
+[1]Delia       |14:45:29 | 30-11-2026| watch: semua video sudah completed
+--> [1]Delia menjalankan: Read Article
+[1]Delia       |14:45:33 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Delia       |14:45:35 | 30-11-2026| mint eligibility: {"userId":"1886502032175161344","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@deliasbrn","status":"submitted","revision":"5ac51880-888b-4206-bb9f-e83738be8347
+[1]Delia       |14:45:35 | 30-11-2026| news: semua artikel sudah dibaca
+--> [1]Delia menjalankan: Quiz Anime
+[1]Delia       |14:45:37 | 30-11-2026| quiz ERROR: quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Music Missions (realtime, bisa lama!)
+[1]Delia       |14:45:38 | 30-11-2026| music ERROR: music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Delia       |14:45:38 | 30-11-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Claim Missions
+[1]Delia       |14:45:38 | 30-11-2026| missions ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Check Eligibility
+
+--- eligibility [1]Delia ---
+  @deliasbrn | score=3730 rank=2069
+  tasks    [####----------------] 4/20
+  missions: ERROR missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  quiz: ERROR quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  watch: ERROR watch-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  music: ERROR music-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  artikel: ERROR news-progress http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Delia menjalankan: Read Manga
+[1]Delia       |14:45:39 | 30-11-2026| manga ERROR: manga-history http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Get Gift
+[1]Delia       |14:45:40 | 30-11-2026| gift ERROR: gifts http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Setup Profile
+[1]Delia       |14:45:40 | 30-11-2026| profile ERROR: member-settings http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Delia menjalankan: Bind Wallet
+[1]Delia       |14:45:40 | 30-11-2026| wallet ERROR: member-settings http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 
 == RINGKASAN ==
-- Delia: daily=- | tasks OK 0/0
+- Delia: daily=claimed | tasks OK 12/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/0 completed | gift 0/0 diterima | profile - | wallet - | mint req=false open=false
