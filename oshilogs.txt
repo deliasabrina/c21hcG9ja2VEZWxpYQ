@@ -12,41 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Delia =====
-[1]Delia       |12:43:22 | 06-12-2026| login OK @deliasbrn | score=4270 rank=1270
-[1]Delia       |12:43:22 | 06-12-2026| serverTime=2026-12-06T12:43:22.000Z local=2026-12-06T12:43:22.737Z
+[1]Delia       |14:25:11 | 07-12-2026| login OK @deliasbrn | score=4320 rank=1268
+[1]Delia       |14:25:11 | 07-12-2026| serverTime=2026-12-07T14:25:11.000Z local=2026-12-07T14:25:11.868Z
 --> [1]Delia menjalankan: Claim Daily
-[1]Delia       |12:43:24 | 06-12-2026| daily: OK +10 poin score=4280
---> [1]Delia menjalankan: Auto All Tasks (4 pending)
-[1]Delia       |12:43:25 | 06-12-2026| [1/4] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/deliasbrn/status/2129556803292818414
-[1]Delia       |12:43:25 | 06-12-2026| delay 10s...
-[1]Delia       |12:43:36 | 06-12-2026| [2/4] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/deliasbrn/status/2129556832791284095
-[1]Delia       |12:43:36 | 06-12-2026| delay 10s...
-[1]Delia       |12:43:47 | 06-12-2026| [3/4] 0bf243ec (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/deliasbrn/status/2129557101324273124
-[1]Delia       |12:43:47 | 06-12-2026| delay 10s...
-[1]Delia       |12:43:58 | 06-12-2026| [4/4] 32761448 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/deliasbrn/status/2129556917249228929
-[1]Delia       |12:43:58 | 06-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Delia       |12:43:59 | 06-12-2026| [1/1] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129529069570338 | proof=https://x.com/deliasbrn/status/2129557038751109408
+[1]Delia       |14:25:13 | 07-12-2026| daily: OK +10 poin score=4330
+--> [1]Delia menjalankan: Auto All Tasks (9 pending)
+[1]Delia       |14:25:14 | 07-12-2026| [1/9] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129944867188895696
+[1]Delia       |14:25:14 | 07-12-2026| delay 10s...
+[1]Delia       |14:25:26 | 07-12-2026| [2/9] 6a967d73 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129944952988765772
+[1]Delia       |14:25:26 | 07-12-2026| delay 10s...
+[1]Delia       |14:25:37 | 07-12-2026| [3/9] 2c9d022a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129944895684424699
+[1]Delia       |14:25:37 | 07-12-2026| delay 10s...
+[1]Delia       |14:25:49 | 07-12-2026| [4/9] 55982424 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129945120945626165
+[1]Delia       |14:25:49 | 07-12-2026| delay 10s...
+[1]Delia       |14:26:00 | 07-12-2026| [5/9] 233dd528 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129944942305191768
+[1]Delia       |14:26:00 | 07-12-2026| delay 10s...
+[1]Delia       |14:26:12 | 07-12-2026| [6/9] 287ba7b3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129945166859430042
+[1]Delia       |14:26:12 | 07-12-2026| delay 10s...
+[1]Delia       |14:26:23 | 07-12-2026| [7/9] f630767f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129945093215209952
+[1]Delia       |14:26:23 | 07-12-2026| delay 10s...
+[1]Delia       |14:26:35 | 07-12-2026| [8/9] 6b35f643 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129945284246251082
+[1]Delia       |14:26:35 | 07-12-2026| delay 10s...
+[1]Delia       |14:26:46 | 07-12-2026| [9/9] 37988698 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212987730392898 | proof=https://x.com/deliasbrn/status/2129945126203546976
+[1]Delia       |14:26:46 | 07-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Delia       |14:26:47 | 07-12-2026| [1/1] 505110c6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"505110c6-5bfe-4421-9134-66fbb91e2eb3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129877303928987 | proof=https://x.com/deliasbrn/status/2129945388259946013
 --> [1]Delia menjalankan: Watch Anime
-[1]Delia       |12:43:59 | 06-12-2026| watch: semua video sudah completed
+[1]Delia       |14:26:48 | 07-12-2026| watch: semua video sudah completed
 --> [1]Delia menjalankan: Read Article
-[1]Delia       |12:44:00 | 06-12-2026| news: 38/38 artikel selesai dibaca
-[1]Delia       |12:44:01 | 06-12-2026| mint eligibility: {"userId":"1886502032175161344","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@deliasbrn","status":"submitted","revision":"5ac51880-888b-4206-bb9f-e83738be8347
-[1]Delia       |12:44:01 | 06-12-2026| news: semua artikel sudah dibaca
+[1]Delia       |14:26:49 | 07-12-2026| news: 38/38 artikel selesai dibaca
+[1]Delia       |14:26:50 | 07-12-2026| mint eligibility: {"userId":"1886502032175161344","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@deliasbrn","status":"submitted","revision":"5ac51880-888b-4206-bb9f-e83738be8347
+[1]Delia       |14:26:50 | 07-12-2026| news: semua artikel sudah dibaca
 --> [1]Delia menjalankan: Quiz Anime
 --> [1]Delia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Delia       |12:44:02 | 06-12-2026| music: kedua misi sudah tercapai, stop
-[1]Delia       |12:44:02 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Delia       |12:44:02 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Delia       |12:44:02 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| music: kedua misi sudah tercapai, stop
+[1]Delia       |14:26:51 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Delia menjalankan: Claim Missions
-[1]Delia       |12:44:03 | 06-12-2026| mission music-listens-10: sudah diklaim
-[1]Delia       |12:44:03 | 06-12-2026| mission music-minutes-30: sudah diklaim
-[1]Delia       |12:44:03 | 06-12-2026| mission anime-completed-3: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| mission music-listens-10: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| mission music-minutes-30: sudah diklaim
+[1]Delia       |14:26:51 | 07-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Delia menjalankan: Check Eligibility
 
 --- eligibility [1]Delia ---
-  @deliasbrn | score=4270 rank=1270
-  tasks    [###########---------] 5/9
+  @deliasbrn | score=4320 rank=1268
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Delia menjalankan: Read Manga
-[1]Delia       |12:44:04 | 06-12-2026| manga: 0/13 chapter belum completed
+[1]Delia       |14:26:53 | 07-12-2026| manga: 0/13 chapter belum completed
 --> [1]Delia menjalankan: Get Gift
-[1]Delia       |12:44:06 | 06-12-2026| gift: 3/12 belum diterima
-[1]Delia       |12:44:07 | 06-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Delia       |12:44:09 | 06-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Delia       |12:44:12 | 06-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Delia       |14:26:55 | 07-12-2026| gift: 3/12 belum diterima
+[1]Delia       |14:26:56 | 07-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Delia       |14:26:58 | 07-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Delia       |14:27:01 | 07-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Delia menjalankan: Setup Profile
-[1]Delia       |12:44:14 | 06-12-2026| profile: bio="https://x.com/deliasbrn" fav=mony rewardAt=1791797242
-[1]Delia       |12:44:14 | 06-12-2026| profile: bonus sudah diklaim, skip
+[1]Delia       |14:27:03 | 07-12-2026| profile: bio="https://x.com/deliasbrn" fav=mony rewardAt=1791797242
+[1]Delia       |14:27:03 | 07-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Delia menjalankan: Bind Wallet
-[1]Delia       |12:44:15 | 06-12-2026| wallet: sudah terikat CvzSDZnNSr... (solana)
+[1]Delia       |14:27:04 | 07-12-2026| wallet: sudah terikat CvzSDZnNSr... (solana)
 
 == RINGKASAN ==
-- Delia: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Delia: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
